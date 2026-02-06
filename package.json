@@ -1,0 +1,6 @@
+{
+    "name": "VLT Octave Addons",
+    "addons": [
+        "https://github.com/vltmedia/Hello-World---Octave-Addon"
+    ]
+}
